@@ -1,15 +1,16 @@
+// Ordem alfabética (apontamento da banca); "Outros Problemas" fica por último.
 export const OCCURRENCE_TYPES: { value: string; label: string }[] = [
   { value: 'BURACO_NA_RUA_OU_CALCADA',              label: 'Buraco na Rua ou Calçada' },
-  { value: 'POSTE_COM_LUZ_QUEIMADA',                label: 'Poste com Luz Queimada' },
-  { value: 'LIXO_ACUMULADO_OU_TERRENO_SUJO',        label: 'Lixo Acumulado ou Terreno Sujo' },
-  { value: 'SINALIZACAO_OU_SEMAFORO_COM_DEFEITO',   label: 'Sinalização ou Semáforo com Defeito' },
-  { value: 'PROBLEMAS_EM_PRACAS_E_PARQUES',         label: 'Problemas em Praças e Parques' },
   { value: 'FALHAS_NO_TRANSPORTE_PUBLICO',          label: 'Falhas no Transporte Público' },
-  { value: 'PROBLEMAS_EM_POSTO_DE_SAUDE_OU_ESCOLA', label: 'Problemas em Posto de Saúde ou Escola' },
-  { value: 'SOM_ALTO_OU_PERTURBACAO_DO_SOSSEGO',    label: 'Som Alto ou Perturbação do Sossego' },
+  { value: 'LIXO_ACUMULADO_OU_TERRENO_SUJO',        label: 'Lixo Acumulado ou Terreno Sujo' },
+  { value: 'MAUS_TRATOS_AOS_ANIMAIS',               label: 'Maus-tratos aos Animais' },
   { value: 'OBRA_IRREGULAR_OU_IMOVEL_ABANDONADO',   label: 'Obra Irregular ou Imóvel Abandonado' },
-  { value: 'MAUS_TRATOS_AOS_ANIMAIS',               label: 'Maus Tratos aos Animais' },
   { value: 'PESSOA_PRECISANDO_DE_AJUDA',            label: 'Pessoa Precisando de Ajuda' },
+  { value: 'POSTE_COM_LUZ_QUEIMADA',                label: 'Poste com Luz Queimada' },
+  { value: 'PROBLEMAS_EM_POSTO_DE_SAUDE_OU_ESCOLA', label: 'Problemas em Posto de Saúde ou Escola' },
+  { value: 'PROBLEMAS_EM_PRACAS_E_PARQUES',         label: 'Problemas em Praças e Parques' },
+  { value: 'SINALIZACAO_OU_SEMAFORO_COM_DEFEITO',   label: 'Sinalização ou Semáforo com Defeito' },
+  { value: 'SOM_ALTO_OU_PERTURBACAO_DO_SOSSEGO',    label: 'Som Alto ou Perturbação do Sossego' },
   { value: 'OUTROS_PROBLEMAS',                      label: 'Outros Problemas' },
 ];
 
